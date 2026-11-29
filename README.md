@@ -1,7 +1,7 @@
 # AIMLHack
 AIML Hackathon in Avishkar event @MNNIT
 <br>
-Team - narayana
+Team - Narayana
 <br>
 Members - Ashwani Tiwari, Ayush Pandey, Ansh Mishra
 <br>
