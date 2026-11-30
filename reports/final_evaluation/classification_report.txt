@@ -1,0 +1,15 @@
+Held-out test classification report (120 designs)
+Random Forest with 100 trees and random_state=42
+Features: seven raw inputs plus log stress ratio
+High Risk rule: class-1 probability >= 0.30
+
+              precision    recall  f1-score   support
+
+       Safer     0.9524    0.9091    0.9302        66
+   High Risk     0.8947    0.9444    0.9189        54
+
+    accuracy                         0.9250       120
+   macro avg     0.9236    0.9268    0.9246       120
+weighted avg     0.9264    0.9250    0.9251       120
+
+For educational assessment only. Model probabilities estimate the competition dataset's High Risk label. They are not certified engineering failure probabilities. Certified engineering safety decisions require a qualified engineering assessment.

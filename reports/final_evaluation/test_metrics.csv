@@ -1,0 +1,2 @@
+dataset,rows,threshold,accuracy,precision,recall,f1,true_positives,true_negatives,false_positives,false_negatives
+held-out test,120,0.3,0.925,0.8947368421052632,0.9444444444444444,0.918918918918919,51,60,6,3

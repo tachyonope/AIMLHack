@@ -1,0 +1,118 @@
+{
+  "train": {
+    "rows": 480,
+    "expected_rows": 480,
+    "columns": [
+      "module_mm",
+      "teeth",
+      "face_width_mm",
+      "torque_Nm",
+      "rpm",
+      "tensile_strength_MPa",
+      "operating_temp_C",
+      "high_risk"
+    ],
+    "dtypes": {
+      "module_mm": "float64",
+      "teeth": "int64",
+      "face_width_mm": "float64",
+      "torque_Nm": "float64",
+      "rpm": "int64",
+      "tensile_strength_MPa": "float64",
+      "operating_temp_C": "float64",
+      "high_risk": "int64"
+    },
+    "missing_values": {
+      "module_mm": 0,
+      "teeth": 0,
+      "face_width_mm": 0,
+      "torque_Nm": 0,
+      "rpm": 0,
+      "tensile_strength_MPa": 0,
+      "operating_temp_C": 0,
+      "high_risk": 0
+    },
+    "infinite_values": {
+      "module_mm": 0,
+      "teeth": 0,
+      "face_width_mm": 0,
+      "torque_Nm": 0,
+      "rpm": 0,
+      "tensile_strength_MPa": 0,
+      "operating_temp_C": 0,
+      "high_risk": 0
+    },
+    "duplicate_rows_beyond_first": 0,
+    "duplicate_feature_rows_beyond_first": 0,
+    "distinct_feature_sets_with_conflicting_labels": 0,
+    "physically_invalid_values": {
+      "module_mm": 0,
+      "teeth": 0,
+      "face_width_mm": 0,
+      "torque_Nm": 0,
+      "rpm": 0,
+      "tensile_strength_MPa": 0,
+      "operating_temp_C": 0
+    },
+    "invalid_labels": 0
+  },
+  "test": {
+    "rows": 120,
+    "expected_rows": 120,
+    "columns": [
+      "module_mm",
+      "teeth",
+      "face_width_mm",
+      "torque_Nm",
+      "rpm",
+      "tensile_strength_MPa",
+      "operating_temp_C",
+      "high_risk"
+    ],
+    "dtypes": {
+      "module_mm": "float64",
+      "teeth": "int64",
+      "face_width_mm": "float64",
+      "torque_Nm": "float64",
+      "rpm": "int64",
+      "tensile_strength_MPa": "float64",
+      "operating_temp_C": "float64",
+      "high_risk": "int64"
+    },
+    "missing_values": {
+      "module_mm": 0,
+      "teeth": 0,
+      "face_width_mm": 0,
+      "torque_Nm": 0,
+      "rpm": 0,
+      "tensile_strength_MPa": 0,
+      "operating_temp_C": 0,
+      "high_risk": 0
+    },
+    "infinite_values": {
+      "module_mm": 0,
+      "teeth": 0,
+      "face_width_mm": 0,
+      "torque_Nm": 0,
+      "rpm": 0,
+      "tensile_strength_MPa": 0,
+      "operating_temp_C": 0,
+      "high_risk": 0
+    },
+    "duplicate_rows_beyond_first": 0,
+    "duplicate_feature_rows_beyond_first": 0,
+    "distinct_feature_sets_with_conflicting_labels": 0,
+    "physically_invalid_values": {
+      "module_mm": 0,
+      "teeth": 0,
+      "face_width_mm": 0,
+      "torque_Nm": 0,
+      "rpm": 0,
+      "tensile_strength_MPa": 0,
+      "operating_temp_C": 0
+    },
+    "invalid_labels": 0
+  },
+  "matching_dtypes": true,
+  "shared_distinct_feature_rows": 0
+}

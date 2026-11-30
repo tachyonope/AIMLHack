@@ -1,0 +1,23 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.matplotlib-cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Local copies of the competition files
+/data/raw/
+/data/reference/
+train.xlsx
+test.xlsx
+Gear_Safety_Classifier.pdf
+
+# Row-level reports include the original workbook labels in worksheet order
+/reports/final_evaluation/test_predictions.csv
+/reports/threshold_comparison/out_of_fold_probabilities.csv
