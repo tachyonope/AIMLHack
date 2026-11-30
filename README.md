@@ -1,5 +1,5 @@
 # AIMLHack
-AIML Hackathon in Avishkar event @MNNIT
+AIML Hackathon in Avishkar event @MNNITA
 <br>
 Team - Narayana
 <br>
