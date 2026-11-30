@@ -1,6 +1,8 @@
 # Local Python environments and caches
 .venv/
 venv/
+
+# Python bytecode and test/tool caches
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -21,3 +23,7 @@ Gear_Safety_Classifier.pdf
 # Row-level reports include the original workbook labels in worksheet order
 /reports/final_evaluation/test_predictions.csv
 /reports/threshold_comparison/out_of_fold_probabilities.csv
+
+# Local temporary files
+*.tmp
+*.temp
